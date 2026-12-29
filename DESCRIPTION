@@ -1,0 +1,17 @@
+Package: HistFloodBayes
+Type: Package
+Title: Bayesian Flood Frequency Analysis with Censored and Historical Data
+Version: 0.1-0
+Authors@R: person(given = "Alberto", family = "Viglione",
+    email = "alberto.viglione@polito.it", role = c("aut", "cre"))
+Description: R wrappers and Stan models for fitting four Bayesian
+    flood-frequency distributions (GEV, LN3, Burr III and TCEV) with
+    exact observations, interval-censored historical flood peaks and
+    threshold-censored years. Includes distribution functions and
+    synthetic examples.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: rstan, stats
+SystemRequirements: A working C++ toolchain for RStan
+NeedsCompilation: no
