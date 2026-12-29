@@ -35,7 +35,7 @@ Or install from a GitHub repository after publishing the source directory:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("YOUR-USERNAME/HistFloodBayes")
+remotes::install_github("alviglio/HistFloodBayes")
 ```
 
 Stan models are compiled when first used and cached in the current R session.
